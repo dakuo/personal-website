@@ -19,6 +19,11 @@ organizations:
 - name: Northeastern University
   url: https://www.northeastern.edu/
 
+- name: Stanford University (Visiting Associate Professor, Computer Science)
+  url: https://profiles.stanford.edu/dakuo
+
+- name: Co-founder, stealth AI agent startup
+
 # Short bio (displayed in user profile at end of posts)
 bio: My research interests include human-computer interaction, human-AI collaboration, natural language processing, health informatics, data science, and computer-supported cooperative work.
 
@@ -82,7 +87,7 @@ email: "d.wang@neu.edu"
 highlight_name: true
 ---
 
-Dakuo Wang is an Associate Professor at Northeastern University, jointly appointed in Khoury College of Computer Sciences and the College of Arts, Media and Design. He leads the [Northeastern University Human-Centered AI Lab (NEU HAI)](https://hailab.io/) and was the Founding Director for the [AI Applications Graduate Program](https://graduate.northeastern.edu/programs/certg-ai-applications/graduate-certificate-in-ai-applications/). He is also a [Visiting Scholar at Stanford University](https://profiles.stanford.edu/dakuo), an [Amazon Scholar](https://www.amazon.science/scholars), and a Microsoft Faculty Advisor. His research develops and evaluates human-centered AI systems for health, education, and collaborative work, with the goal of democratizing AI through effective human-AI collaboration. Our work is currently supported by NSF 2302730, NIH R01CA301579, R01HD120364, R01AI188576, R01MD018424, VA/HSR IIR 22-204, Microsoft Research, and Amazon.
+Dakuo Wang is an Associate Professor at Northeastern University, jointly appointed in Khoury College of Computer Sciences and the College of Arts, Media and Design. He leads the [Northeastern University Human-Centered AI Lab (NEU HAI)](https://hailab.io/) and was the Founding Director for the [AI Applications Graduate Program](https://graduate.northeastern.edu/programs/certg-ai-applications/graduate-certificate-in-ai-applications/). He is also a [Visiting Associate Professor in Computer Science at Stanford University](https://profiles.stanford.edu/dakuo), the co-founder of a stealth AI agent startup, an [Amazon Scholar](https://www.amazon.science/scholars), and a Microsoft Faculty Advisor. His research develops and evaluates human-centered AI systems for health, education, and collaborative work, with the goal of democratizing AI through effective human-AI collaboration. Our work is currently supported by NSF 2302730, NIH R01CA301579, R01HD120364, R01AI188576, R01MD018424, VA/HSR IIR 22-204, Microsoft Research, and Amazon.
 
 Previously, Dakuo was a Senior Staff Member at IBM Research and Principal Investigator at the MIT-IBM Watson AI Lab. He received his Ph.D. from the University of California, Irvine (advisors: [Judith Olson](https://en.wikipedia.org/wiki/Judith_S._Olson) and [Gary Olson](https://en.wikipedia.org/wiki/Gary_M._Olson)), and has worked as a designer, researcher, and engineer in the U.S., China, and France. ACM has recognized him as an [ACM Distinguished Speaker](https://speakers.acm.org/speakers/wang_12069).   
 
