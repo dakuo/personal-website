@@ -7,6 +7,10 @@ Sources:
     "links": [["Twitter"|"LinkedIn", url], ...]}. A post on both platforms is ONE entry with both links.
   - scripts/news_sync/lab_extra_links.json: {"<start of a lab news item>": [[name, url], ...]}
     to attach a social link to an existing lab item instead of duplicating it.
+  - scripts/news_sync/personal_news.json: items written for this site only (e.g. one summary
+    item per conference instead of the lab's one-item-per-paper news). Same shape as social_posts.
+  - scripts/news_sync/lab_skip.json: ["<start of a lab news item>", ...]; lab items starting with
+    any of these are left out because a personal_news item already summarizes them.
 
 Usage (from repo root): python3 -I scripts/news_sync/build_news.py
 """
@@ -40,13 +44,16 @@ def main():
     lab = fetch_lab()
     soc = json.load(open(os.path.join(HERE, 'social_posts.json')))
     extra = json.load(open(os.path.join(HERE, 'lab_extra_links.json')))
+    own = json.load(open(os.path.join(HERE, 'personal_news.json')))
+    skip = json.load(open(os.path.join(HERE, 'lab_skip.json')))
+    lab = [i for i in lab if not any(i['md'].startswith(k) for k in skip)]
     for i in lab:
         for k, v in extra.items():
             if i['md'].startswith(k):
                 i['links'] = v
     # Month-only / year-only lab items sort after dated items in the same period.
     key = lambda i: (i['datetime'] + '-00-00')[:10]
-    items = sorted(lab + soc, key=key, reverse=True)
+    items = sorted(lab + soc + own, key=key, reverse=True)
     li = []
     for i in items:
         ls = i.get('links', [])
@@ -75,7 +82,7 @@ design:
 <p style="margin-top:12px;">More: <a href="https://hailab.io/news" target="_blank" rel="noopener">lab news</a> · <a href="https://twitter.com/dakuowang" target="_blank" rel="noopener">Twitter</a> · <a href="https://www.linkedin.com/in/dakuowang/" target="_blank" rel="noopener">LinkedIn</a></p>
 '''
     open(os.path.join(ROOT, 'content/home/news.md'), 'w').write(out)
-    print(f'{len(items)} news items ({len(lab)} lab, {len(soc)} social)')
+    print(f'{len(items)} news items ({len(lab)} lab, {len(soc)} social, {len(own)} personal)')
 
 if __name__ == '__main__':
     main()
