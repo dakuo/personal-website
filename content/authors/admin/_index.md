@@ -60,22 +60,19 @@ social:
 - icon: envelope
   icon_pack: fas
   link: 'mailto:d.wang@neu.edu'
-- icon: twitter
+- icon: x-twitter
   icon_pack: fab
   link: https://twitter.com/dakuowang
-- icon: google-scholar  # Alternatively, use `google-scholar` icon from `ai` icon pack
+- icon: linkedin
+  icon_pack: fab
+  link: https://www.linkedin.com/in/dakuowang/
+- icon: google-scholar
   icon_pack: ai
   link: https://scholar.google.com/citations?user=Uno8dugAAAAJ&hl=en
-  
-#- icon: github
-#  icon_pack: fab
-#  link: https://github.com/gcushen
-#- icon: linkedin
-#  icon_pack: fab
-#  link: https://www.linkedin.com/
-# Link to a PDF of your resume/CV.
-# To use: copy your resume to `static/media/resume.pdf`, enable `ai` icons in `params.toml`, 
-# and uncomment the lines below.
+- icon: flask
+  icon_pack: fas
+  link: https://hailab.io/
+# Link to a PDF of your CV in static/media/.
 - icon: cv
   icon_pack: ai
   link: media/CV_Wang.pdf
@@ -87,13 +84,19 @@ email: "d.wang@neu.edu"
 highlight_name: true
 ---
 
-Dakuo Wang is an Associate Professor at Northeastern University, jointly appointed in Khoury College of Computer Sciences and the College of Arts, Media and Design. He leads the [Northeastern University Human-Centered AI Lab (NEU HAI)](https://hailab.io/) and was the Founding Director for the [AI Applications Graduate Program](https://graduate.northeastern.edu/programs/certg-ai-applications/graduate-certificate-in-ai-applications/). He is also a [Visiting Associate Professor in Computer Science at Stanford University](https://profiles.stanford.edu/dakuo), the co-founder of a stealth AI agent startup, an [Amazon Scholar](https://www.amazon.science/scholars), and a Microsoft Faculty Advisor. His research develops and evaluates human-centered AI systems for health, education, and collaborative work, with the goal of democratizing AI through effective human-AI collaboration. Our work is currently supported by NSF 2302730, NIH R01CA301579, R01HD120364, R01AI188576, R01MD018424, VA/HSR IIR 22-204, Microsoft Research, and Amazon.
+Dakuo Wang is an Associate Professor at Northeastern University, jointly appointed in Khoury College of Computer Sciences and the College of Arts, Media and Design, where he leads the [Human-Centered AI Lab (NEU HAI)](https://hailab.io/). His research develops and evaluates human-centered AI systems for health, education, and collaborative work, with the goal of democratizing AI through effective human-AI collaboration.
 
-Previously, Dakuo was a Senior Staff Member at IBM Research and Principal Investigator at the MIT-IBM Watson AI Lab. He received his Ph.D. from the University of California, Irvine (advisors: [Judith Olson](https://en.wikipedia.org/wiki/Judith_S._Olson) and [Gary Olson](https://en.wikipedia.org/wiki/Gary_M._Olson)), and has worked as a designer, researcher, and engineer in the U.S., China, and France. ACM has recognized him as an [ACM Distinguished Speaker](https://speakers.acm.org/speakers/wang_12069).   
+He is also a [Visiting Associate Professor in Computer Science at Stanford University](https://profiles.stanford.edu/dakuo), the co-founder of a stealth AI agent startup, an [Amazon Scholar](https://www.amazon.science/scholars), and a Microsoft Faculty Advisor. He was the Founding Director of Northeastern's [AI Applications Graduate Program](https://graduate.northeastern.edu/programs/certg-ai-applications/graduate-certificate-in-ai-applications/).
 
-**<font color="green">[NEU HAI](https://hailab.io/) is hiring: for the 2026-27 academic year, we are recruiting about 5 PhD students and 1 research scientist/postdoc. Before applying, please first read our [lab norms](https://hailab.io/join/); if you agree with them, apply via [this form](https://docs.google.com/forms/d/e/1FAIpQLSfF3VInOTX0HrttFkDlAo7YeS-xyU1bEJc78BC_u2RZsKs4bA/viewform).</font>**
+Previously, Dakuo was a Senior Staff Member at IBM Research and Principal Investigator at the MIT-IBM Watson AI Lab. He received his Ph.D. from the University of California, Irvine (advisors: [Judith Olson](https://en.wikipedia.org/wiki/Judith_S._Olson) and [Gary Olson](https://en.wikipedia.org/wiki/Gary_M._Olson)), and has worked as a designer, researcher, and engineer in the U.S., China, and France. He is an [ACM Distinguished Speaker](https://speakers.acm.org/speakers/wang_12069).
 
-Our full, up-to-date publication list is on the [NEU HAI lab website](https://hailab.io/publications); see also [Google Scholar](https://scholar.google.com/citations?user=Uno8dugAAAAJ&hl=en).
+<div class="hiring-callout">
+
+**NEU HAI is hiring.** For 2026-27 we are recruiting about 5 PhD students and 1 research scientist/postdoc. Please first read our [lab norms](https://hailab.io/join/); if you agree with them, apply via [this form](https://docs.google.com/forms/d/e/1FAIpQLSfF3VInOTX0HrttFkDlAo7YeS-xyU1bEJc78BC_u2RZsKs4bA/viewform).
+
+</div>
+
+Our full, up-to-date publication list is on the [NEU HAI lab website](https://hailab.io/publications); see also [Google Scholar](https://scholar.google.com/citations?user=Uno8dugAAAAJ&hl=en). Our work is supported by NSF 2302730, NIH R01CA301579, R01HD120364, R01AI188576, R01MD018424, VA/HSR IIR 22-204, Microsoft Research, and Amazon.
 <!-- {{< icon name="download" pack="fas" >}} Download my {{< staticref "media/CV_Wang.pdf" "newtab" >}}resumé{{< /staticref >}}. -->
 
 <!-- News:

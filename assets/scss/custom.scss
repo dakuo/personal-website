@@ -1,0 +1,35 @@
+// Site overrides (loaded last by the Wowchemy theme).
+
+// Hiring notice in the About section: readable in light and dark mode.
+.hiring-callout {
+  margin: 1.25rem 0;
+  padding: 0.9rem 1.1rem;
+  border-left: 4px solid #2e7d32;
+  border-radius: 4px;
+  background: rgba(46, 125, 50, 0.08);
+}
+.hiring-callout p { margin: 0; }
+.dark .hiring-callout {
+  border-left-color: #81c784;
+  background: rgba(129, 199, 132, 0.12);
+}
+
+// Callout boxes (e.g. the Publications note) were bright white in dark mode.
+.dark .alert-note {
+  color: inherit;
+  background-color: rgba(100, 181, 246, 0.1);
+  border-color: #64b5f6;
+}
+.dark div.alert > div:first-child::before { color: #64b5f6; }
+
+// X (Twitter) logo: Font Awesome 5 in this theme has no X icon, so draw it with a mask.
+// Path from Font Awesome 6 "x-twitter" (CC BY 4.0).
+.fa-x-twitter::before {
+  content: "";
+  display: inline-block;
+  width: 0.9em;
+  height: 0.9em;
+  background-color: currentColor;
+  -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'%3E%3Cpath d='M389.2 48h70.6L305.6 224.2 487 464H345L233.7 318.6 106.5 464H35.8L200.7 275.5 26.8 48H172.4L272.9 180.9 389.2 48zM364.4 421.8h39.1L151.1 88h-42L364.4 421.8z'/%3E%3C/svg%3E") no-repeat center / contain;
+  mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'%3E%3Cpath d='M389.2 48h70.6L305.6 224.2 487 464H345L233.7 318.6 106.5 464H35.8L200.7 275.5 26.8 48H172.4L272.9 180.9 389.2 48zM364.4 421.8h39.1L151.1 88h-42L364.4 421.8z'/%3E%3C/svg%3E") no-repeat center / contain;
+}

@@ -1,0 +1,67 @@
+{
+  "Welcome to [Yao Du]": [
+    "Welcome [Yao Du](https://dornsife.usc.edu/ccls/yao-du/), our new Associate Research Scientist! She builds AI tools for people with communication disorders."
+  ],
+  "Three papers accepted to NeurIPS 2026": [
+    "[Firefly](https://arxiv.org/abs/2605.17558), led by [Yuxuan Lu](https://yuxuan.lu), is accepted to NeurIPS 2026: verified tool-call training data from real APIs.",
+    "[SpanUQ](https://arxiv.org/abs/2607.05721), led by [Yimeng Zhang](https://damon-demon.github.io/), is accepted to NeurIPS 2026: span-level uncertainty for LLM outputs.",
+    "[StaRPO](https://arxiv.org/abs/2604.08905), led by [Jinghan Zhang](https://jinghanzhang1998.github.io), is accepted to NeurIPS 2026: stability-aware RL for reasoning."
+  ],
+  "Our project “BEACON": [
+    "NIH funds BEACON, a bilingual AI that helps caregivers follow an older patient’s ICU care."
+  ],
+  "Four papers accepted to the ACL 2026 main conference": [
+    "Four papers accepted to the ACL 2026 main conference. See you in San Diego!"
+  ],
+  "Two more papers in Findings of ACL 2026": [
+    "Two papers in Findings of ACL 2026, on [agentic conversational search](https://doi.org/10.18653/v1/2026.findings-acl.443) and [efficient diffusion language models](https://doi.org/10.18653/v1/2026.findings-acl.1344)."
+  ],
+  "Seven papers accepted to CHI 2026": [
+    "Seven papers accepted to CHI 2026, from [post-surgery care](https://doi.org/10.1145/3772318.3791960) to [GUI agents facing dark patterns](https://doi.org/10.1145/3772318.3791568). See you in Barcelona!"
+  ],
+  "Two papers accepted to ICLR 2026": [
+    "[Shop-R1](https://openreview.net/forum?id=fkIePp9YEO) is accepted to ICLR 2026: rewarding LLMs to simulate online shoppers.",
+    "[“SFT Doesn’t Always Hurt General Capabilities”](https://openreview.net/forum?id=ru93xpQFi1) is accepted to ICLR 2026."
+  ],
+  "“RECOVER: Designing": [
+    "RECOVER, an LLM-based remote monitoring system for cancer surgery recovery, is accepted to CSCW 2026."
+  ],
+  "New journal papers:": [
+    "[SurgWound-Bench](https://doi.org/10.1038/s41746-026-02791-3) is published in npj Digital Medicine.",
+    "[WatchGuardian](https://doi.org/10.1145/3788689) is published in ACM Transactions on Computing for Healthcare.",
+    "[“Should I Give Up Now?”](https://doi.org/10.1145/3801972) is published in ACM TOSEM."
+  ],
+  "Lab members are at NeurIPS 2025": [
+    "Lab members at NeurIPS 2025 in San Diego for two workshops, on multi-turn LLMs and agent environments."
+  ],
+  "Five papers accepted to CHI 2025": [
+    "Five papers accepted to CHI 2025, from children’s story reading to CardioAI. See you in Yokohama!"
+  ],
+  "Two papers at CSCW 2025": [
+    "CSCW 2025: [“Mango Mango”](https://doi.org/10.1145/3757442), an LLM cooking assistant.",
+    "CSCW 2025: [“Secret Use of Large Language Model (LLM)”](https://doi.org/10.1145/3711061)."
+  ],
+  "Two papers at CHI 2024": [
+    "CHI 2024: [rethinking human-AI collaboration](https://doi.org/10.1145/3613904.3642343) in sepsis diagnosis.",
+    "CHI 2024: [“It’s a Fair Game, or Is It?”](https://doi.org/10.1145/3613904.3642385), on disclosure risks with LLM chatbots."
+  ],
+  "Three papers at CSCW 2024": [
+    "CSCW 2024: [children-centered AI for preschool storytelling](https://doi.org/10.1145/3687035).",
+    "CSCW 2024: [second opinions in AI-assisted decisions](https://doi.org/10.1145/3653708).",
+    "CSCW 2024: [teachers and students specifying datasets for ML](https://doi.org/10.1145/3637358)."
+  ],
+  "Two papers in IMWUT 2024": [
+    "IMWUT 2024: [Talk2Care](https://doi.org/10.1145/3659625), an LLM voice assistant linking care providers and older adults.",
+    "IMWUT 2024: [Mental-LLM](https://doi.org/10.1145/3643540), mental health prediction from online text."
+  ],
+  "Prof. Dakuo Wang visited HKUST": [
+    "Visited HKUST. Thanks to [Prof. Huamin Qu](http://huamin.org/) and [Prof. Xiaojuan Ma](https://www.cse.ust.hk/~mxj/) for great conversations."
+  ],
+  "Our project “MindGuard": [
+    "NIH funds MindGuard, a multimodal AI system that predicts mental health problems early after youth concussion."
+  ],
+  "[“SepsisCalc”]": [
+    "KDD 2025: [SepsisCalc](https://doi.org/10.1145/3690624.3709402).",
+    "IMWUT 2025: [Vital Insight](https://doi.org/10.1145/3749508), making sense of personal tracking data with visualization and LLMs."
+  ]
+}

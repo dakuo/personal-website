@@ -9,6 +9,8 @@ Sources:
     to attach a social link to an existing lab item instead of duplicating it.
   - scripts/news_sync/personal_news.json: items written for this site only (e.g. one summary
     item per conference instead of the lab's one-item-per-paper news). Same shape as social_posts.
+  - scripts/news_sync/lab_rewrite.json: {"<start of a lab news item>": ["md", ...]}; replaces a lab
+    item on this site only with one or more shorter items (same date; links stay on the first).
   - scripts/news_sync/lab_skip.json: ["<start of a lab news item>", ...]; lab items starting with
     any of these are left out because a personal_news item already summarizes them.
 
@@ -51,6 +53,16 @@ def main():
         for k, v in extra.items():
             if i['md'].startswith(k):
                 i['links'] = v
+    rewrite = json.load(open(os.path.join(HERE, 'lab_rewrite.json')))
+    out_lab = []
+    for i in lab:
+        k = next((k for k in rewrite if i['md'].startswith(k)), None)
+        if k is None:
+            out_lab.append(i)
+            continue
+        for n, md in enumerate(rewrite[k]):
+            out_lab.append(dict(i, md=md, links=i.get('links', []) if n == 0 else []))
+    lab = out_lab
     # Month-only / year-only lab items sort after dated items in the same period.
     key = lambda i: (i['datetime'] + '-00-00')[:10]
     items = sorted(lab + soc + own, key=key, reverse=True)
