@@ -19,7 +19,7 @@ organizations:
 - name: Northeastern University
   url: https://www.northeastern.edu/
 
-- name: Stanford University (Visiting Associate Professor, Computer Science)
+- name: Stanford University (Visiting)
   url: https://profiles.stanford.edu/dakuo
 
 - name: Co-founder, stealth AI agent startup

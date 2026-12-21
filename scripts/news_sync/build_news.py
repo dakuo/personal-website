@@ -11,6 +11,7 @@ Sources:
     item per conference instead of the lab's one-item-per-paper news). Same shape as social_posts.
   - scripts/news_sync/lab_rewrite.json: {"<start of a lab news item>": ["md", ...]}; replaces a lab
     item on this site only with one or more shorter items (same date; links stay on the first).
+  - "New" marker: items starting with "🎉 " (lab items get it from hailab.io; own/social items carry it in md).
   - scripts/news_sync/lab_skip.json: ["<start of a lab news item>", ...]; lab items starting with
     any of these are left out because a personal_news item already summarizes them.
 
@@ -48,20 +49,24 @@ def main():
     extra = json.load(open(os.path.join(HERE, 'lab_extra_links.json')))
     own = json.load(open(os.path.join(HERE, 'personal_news.json')))
     skip = json.load(open(os.path.join(HERE, 'lab_skip.json')))
-    lab = [i for i in lab if not any(i['md'].startswith(k) for k in skip)]
+    # A lab item may start with the "new" emoji; match keys against the text after it.
+    NEW = '🎉 '
+    base = lambda md: md[len(NEW):] if md.startswith(NEW) else md
+    lab = [i for i in lab if not any(base(i['md']).startswith(k) for k in skip)]
     for i in lab:
         for k, v in extra.items():
-            if i['md'].startswith(k):
+            if base(i['md']).startswith(k):
                 i['links'] = v
     rewrite = json.load(open(os.path.join(HERE, 'lab_rewrite.json')))
     out_lab = []
     for i in lab:
-        k = next((k for k in rewrite if i['md'].startswith(k)), None)
+        k = next((k for k in rewrite if base(i['md']).startswith(k)), None)
         if k is None:
             out_lab.append(i)
             continue
         for n, md in enumerate(rewrite[k]):
-            out_lab.append(dict(i, md=md, links=i.get('links', []) if n == 0 else []))
+            mark = NEW if i['md'].startswith(NEW) else ''
+            out_lab.append(dict(i, md=mark + md, links=i.get('links', []) if n == 0 else []))
     lab = out_lab
     # Month-only / year-only lab items sort after dated items in the same period.
     key = lambda i: (i['datetime'] + '-00-00')[:10]
